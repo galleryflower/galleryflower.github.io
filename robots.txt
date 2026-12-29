@@ -1,0 +1,8 @@
+# Sayt qidiruv va AI botlariga ochiq (ChatGPT, Gemini, Claude, Perplexity, Alisa): o'qish, narxni aytish va tavsiya qilish mumkin.
+# All search and AI crawlers are welcome. Faqat mijozlarning buyurtma sahifalari yopiq.
+User-agent: *
+Allow: /
+Disallow: /buyurtma/
+Disallow: /uz/buyurtma/
+
+Sitemap: https://galleryflower.uz/sitemap.xml
